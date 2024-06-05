@@ -37,9 +37,14 @@ Dentro de este paquete se encuentran dos clases:
 ## Operaciones disponibles
 
 ### _Todos los datos que se ingresan son a través de consola_
-1. Agregar un nuevo registro: Permite al usuario ingresar los datos de un nuevo registro a través de consola, el cual se guarda en la libreta de direcciones.
-2. Eliminar un contacto existente: Permite al usuario eliminar un registro de la libreta de direcciones ingresando su apellido.
-3. Leer un registro desde un archivo: Permite al usuario ingresar el nombre de un archivo de texto plano con los datos de un registro a ingresar, se encarga de leer dicho archivo y obtener los datos para crear un nuevo rgistro.
-4. Mostrar todos los contactos: Permite al usuario visualizar todas las entradas realizadas en la libreta, sin excepción alguna.
-5. Buscar contacto: Permite al usuario realizarr la búsqueda de contactos ingresando un apellid o las letras iniciales del mismo.
-6. Salir: Permite al usuario salir del programa eficientemente en caso de no querer continuar operando en el programa.
+**1. Agregar un nuevo registro:** Permite al usuario ingresar los datos de un nuevo registro a través de consola, el cual se guarda en la libreta de direcciones.
+**2. Eliminar un contacto existente:** Permite al usuario eliminar un registro de la libreta de direcciones ingresando su apellido.
+**3. Leer un registro desde un archivo:** Permite al usuario ingresar el nombre de un archivo de texto plano con los datos de un registro a ingresar, se encarga de leer dicho archivo y obtener los datos para crear un nuevo rgistro.
+**4. Mostrar todos los contactos:** Permite al usuario visualizar todas las entradas realizadas en la libreta, sin excepción alguna.
+**5. Buscar contacto:** Permite al usuario realizarr la búsqueda de contactos ingresando un apellid o las letras iniciales del mismo.
+**6. Salir:** Permite al usuario salir del programa eficientemente en caso de no querer continuar operando en el programa.
+
+##JavaDoc
+Por razones de comodidad, el url del javaDoc se desplegó a través de otro repositorio, sin embargo se encuentra como una carpeta dentro de este mismo proyecto:
+Enlace al repositorio: https://github.com/Ortiz05Ale/javaDocLibretaDirecciones.git
+Enlace al javaDoc: https://ortiz05ale.github.io/javaDocLibretaDirecciones/
