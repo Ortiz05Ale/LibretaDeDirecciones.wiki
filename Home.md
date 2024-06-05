@@ -47,4 +47,9 @@ Dentro de este paquete se encuentran dos clases:
 ##JavaDoc
 Por razones de comodidad, el url del javaDoc se desplegó a través de otro repositorio, sin embargo se encuentra como una carpeta dentro de este mismo proyecto:
 Enlace al repositorio: https://github.com/Ortiz05Ale/javaDocLibretaDirecciones.git
+
 Enlace al javaDoc: https://ortiz05ale.github.io/javaDocLibretaDirecciones/
+
+## UML/Diseño
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/e1304f2a-286f-4b5c-a714-84b8d6bb9b60)
+
