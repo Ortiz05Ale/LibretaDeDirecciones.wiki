@@ -51,5 +51,12 @@ Enlace al repositorio: https://github.com/Ortiz05Ale/javaDocLibretaDirecciones.g
 Enlace al javaDoc: https://ortiz05ale.github.io/javaDocLibretaDirecciones/
 
 ## UML/Diseño
+El siguiente modelo corresponde a la primera versión, en la cual solo me basé en lo especificado en el documento sin mucho análisis
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/e1304f2a-286f-4b5c-a714-84b8d6bb9b60)
+
+El siguiente modelo corresponde a la versión final
+![LibretaDeDirecciones](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/925e7737-5e4c-4157-a585-452820a79ba4)
+
+##Capturas de pantalla del sistema
+
 
