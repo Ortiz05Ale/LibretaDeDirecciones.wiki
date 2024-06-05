@@ -34,8 +34,9 @@ Dentro de este paquete se encuentran dos clases:
 1. **AddressEntryTest:** Prueba el correcto funcionamiento de los constructores de la clase, así como el funcionamiento de los getters y setters y el método toString el cual da el formato de salida al imprimir n registro.
 2. **AddressBookTest:** Prueba los métodos principales con los que el usuario interactua, todo lo relacionado con la mutación del ArrayList.
 
-##Operaciones disponibles
-###_Todos los datos que se ingresan son a través de consola_
+## Operaciones disponibles
+
+### _Todos los datos que se ingresan son a través de consola_
 1. Agregar un nuevo registro: Permite al usuario ingresar los datos de un nuevo registro a través de consola, el cual se guarda en la libreta de direcciones.
 2. Eliminar un contacto existente: Permite al usuario eliminar un registro de la libreta de direcciones ingresando su apellido.
 3. Leer un registro desde un archivo: Permite al usuario ingresar el nombre de un archivo de texto plano con los datos de un registro a ingresar, se encarga de leer dicho archivo y obtener los datos para crear un nuevo rgistro.
