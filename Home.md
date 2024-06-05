@@ -120,7 +120,7 @@ Para esto se llevó un formato a lo que corresponde cada commit
 
 Hay algunos commits que no tienen un formato, esos fueron de un problema que tuve con el repositorio y olvidé agregar una nomenclatura para el commit.
 
-![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/bcb77fe6-f90f-4efe-85f0-6db284d98d31)
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/ffd54098-8bcd-4b7b-b09d-d38bf7649d17)
 
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/1b9c87b9-4739-48a2-b9b0-084530944278)
 
