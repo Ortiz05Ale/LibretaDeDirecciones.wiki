@@ -105,10 +105,21 @@ El siguiente modelo corresponde a la versión final
 * Búsqueda de contacto no existente
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/67d9780f-f6d3-462b-b508-3c6244a5c1cd)
 
+### Salida del programa
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/505f5275-2e23-4f4a-9406-80c9e6dec4cc)
 
+### Historial de Commits
+Para esto se llevó un formato a lo que corresponde cada commit
+* [feat]: Corresponde a una nueva característica o función para el usuario 
+* [fix]: Corresponde al arreglo de un bug que afecte al correcto funcionamiento del sistema
+* [docs]: Corresponde a cambios en la documentación 
+* [test]: Añadir y refactorizar test 
+* [refactor]: Refactorizar ciertos métodos o test
 
+Hay algunos commits que no tienen un formato, esos fueron de un problema que tuve con el repositorio y olvidé agregar una nomenclatura para el commit.
 
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/2f757d32-6cdb-412b-8f41-3e170fa1fdec)
 
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/1b9c87b9-4739-48a2-b9b0-084530944278)
 
-
-
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/b9976930-7c61-44cc-b55e-222d7cba1b55)
