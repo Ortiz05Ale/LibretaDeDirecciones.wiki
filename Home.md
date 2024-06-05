@@ -46,6 +46,7 @@ Dentro de este paquete se encuentran dos clases:
 
 ##JavaDoc
 Por razones de comodidad, el url del javaDoc se desplegó a través de otro repositorio, sin embargo se encuentra como una carpeta dentro de este mismo proyecto:
+
 Enlace al repositorio: https://github.com/Ortiz05Ale/javaDocLibretaDirecciones.git
 
 Enlace al javaDoc: https://ortiz05ale.github.io/javaDocLibretaDirecciones/
@@ -80,6 +81,7 @@ El siguiente modelo corresponde a la versión final
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/3fbdbf3e-4564-4a8d-8ef7-1d0f62049efe)
 
 * Validación en caso de que el contacto que se desea agregar manualmente ya exista:
+
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/c9c7a881-d058-498a-9449-60ace5953e8d)
 
 * Mostrar los contactos existentes
@@ -108,7 +110,7 @@ El siguiente modelo corresponde a la versión final
 ### Salida del programa
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/505f5275-2e23-4f4a-9406-80c9e6dec4cc)
 
-### Historial de Commits
+## Historial de Commits
 Para esto se llevó un formato a lo que corresponde cada commit
 * [feat]: Corresponde a una nueva característica o función para el usuario 
 * [fix]: Corresponde al arreglo de un bug que afecte al correcto funcionamiento del sistema
