@@ -57,6 +57,58 @@ El siguiente modelo corresponde a la primera versión, en la cual solo me basé 
 El siguiente modelo corresponde a la versión final
 ![LibretaDeDirecciones](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/925e7737-5e4c-4157-a585-452820a79ba4)
 
-##Capturas de pantalla del sistema
+## Capturas de pantalla del sistema
+
+### Evidencia 1: 
+* Contenido del archivo que se va a leer: 
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/e5a1245d-38ac-4223-ac5b-628e16cf4446)
+
+* Entrada desde consola:
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/27348ef9-8c01-475b-b58f-7aea6a013731)
+
+* Salida después de la lectura del archivo:
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/ae889a00-8ae1-4def-9e6f-2ccbdb0753bd)
+
+*Cuenta con un método de validación en caso de que se quiera cargar nuevamente el archivo con los mismos registros:
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/06b4f8f9-02af-4d63-851a-c280ea90546e)
+
+### Evidencia 2:
+* Agregar un nuevo registro
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/c7629233-5310-43ac-963b-778d630dcba5)
+
+*Se tiene la validación de cada campo para que este no quede vacío
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/3fbdbf3e-4564-4a8d-8ef7-1d0f62049efe)
+
+*Validación en caso de que el contacto que se desea agregar manualmente ya exista:
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/c9c7a881-d058-498a-9449-60ace5953e8d)
+
+* Mostrar los contactos existentes
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/39dcec01-7f48-4a8a-b0a2-063794c46b35)
+
+### Evidencia 3:
+* Eliminación de un registro
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/48e5e78b-9d91-4892-9f5c-8b345fe93772)
+
+*En caso de que el contacto no exista
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/9e82dd53-2b3e-47a4-8d09-2bfee2263d0e)
+
+*En caso de que ya no se desee eliminar el contacto
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/accf4650-7328-43e2-957f-1009a12269c3)
+
+*Mostrar los contactos existentes
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/cd5f755c-3808-43e1-b376-7386ece50407)
+
+### Evidencia 4:
+* Búsqueda de contacto existente
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/8ce38e9b-7639-4694-8edb-423c991bf5db)
+
+* Búsqueda de contacto no existente
+![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/67d9780f-f6d3-462b-b508-3c6244a5c1cd)
+
+
+
+
+
+
 
 
