@@ -69,17 +69,17 @@ El siguiente modelo corresponde a la versión final
 * Salida después de la lectura del archivo:
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/ae889a00-8ae1-4def-9e6f-2ccbdb0753bd)
 
-*Cuenta con un método de validación en caso de que se quiera cargar nuevamente el archivo con los mismos registros:
+* Cuenta con un método de validación en caso de que se quiera cargar nuevamente el archivo con los mismos registros:
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/06b4f8f9-02af-4d63-851a-c280ea90546e)
 
 ### Evidencia 2:
 * Agregar un nuevo registro
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/c7629233-5310-43ac-963b-778d630dcba5)
 
-*Se tiene la validación de cada campo para que este no quede vacío
+* Se tiene la validación de cada campo para que este no quede vacío
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/3fbdbf3e-4564-4a8d-8ef7-1d0f62049efe)
 
-*Validación en caso de que el contacto que se desea agregar manualmente ya exista:
+* Validación en caso de que el contacto que se desea agregar manualmente ya exista:
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/c9c7a881-d058-498a-9449-60ace5953e8d)
 
 * Mostrar los contactos existentes
@@ -89,13 +89,13 @@ El siguiente modelo corresponde a la versión final
 * Eliminación de un registro
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/48e5e78b-9d91-4892-9f5c-8b345fe93772)
 
-*En caso de que el contacto no exista
+* En caso de que el contacto no exista
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/9e82dd53-2b3e-47a4-8d09-2bfee2263d0e)
 
-*En caso de que ya no se desee eliminar el contacto
+* En caso de que ya no se desee eliminar el contacto
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/accf4650-7328-43e2-957f-1009a12269c3)
 
-*Mostrar los contactos existentes
+* Mostrar los contactos existentes
 ![image](https://github.com/Ortiz05Ale/LibretaDeDirecciones/assets/133040376/cd5f755c-3808-43e1-b376-7386ece50407)
 
 ### Evidencia 4:
